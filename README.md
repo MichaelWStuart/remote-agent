@@ -1,6 +1,6 @@
 # Remote Agent
 
-Control Claude Code CLI from your phone. Start Claude on your laptop, leave, and keep coding from anywhere via ngrok tunnel.
+Control Claude Code CLI from your phone via a web browser.
 
 ## Install
 
@@ -12,7 +12,7 @@ Control Claude Code CLI from your phone. Start Claude on your laptop, leave, and
 # - Claude Code CLI
 
 # Clone and install
-git clone <repo-url>
+git clone https://github.com/MichaelWStuart/remote-agent.git
 cd remote-agent
 pnpm install
 
@@ -26,11 +26,13 @@ pnpm build
 
 ## Run
 
+From any project directory you want Claude to work in:
+
 ```bash
-node dist/server/index.js
+node ~/remote-agent/dist/server/index.js --agent claude
 ```
 
-This starts a server on port 4123 and creates an ngrok tunnel. Open the printed URL on your phone.
+This starts a server and creates an ngrok tunnel. Copy the URL it prints and open it in your phone's browser.
 
 ## How It Works
 
